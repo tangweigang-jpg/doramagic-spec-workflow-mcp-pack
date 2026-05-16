@@ -28,7 +28,7 @@ The root cause: **the spec lived in a chat thread, not in an executable workflow
 ```
 
 Quick links:
-[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md)
+[Start](./AGENTS.md) · [Prompt](./01_PROMPT_PREVIEW.md) · [Evals](./06_EVALS/) · [Pitfalls](./03_PITFALL_LOG.md) · [Manual](./05_HUMAN_MANUAL.md)
 
 ## When This Pack Helps
 
@@ -41,6 +41,7 @@ Use this pack when you want an AI agent to load a spec-driven workflow protocol 
 - Acceptance checks (06_EVALS/).
 - Pitfall log and recovery steps (03_PITFALL_LOG.md).
 - Boundary and risk card (04_BOUNDARY_RISK_CARD.md).
+- Human reference manual (`05_HUMAN_MANUAL.md`) — architecture, components, and failure taxonomy.
 - Source attribution and upstream links.
 
 ## AGENTS.md for Claude Code and AI Coding Agents
