@@ -1,4 +1,4 @@
-# spec-workflow-mcp Doramagic Pack
+# Spec Workflow MCP AI Context Pack for Claude Code, Codex, Cursor, and Aider
 
 Pack version: `v1.0.0` · Last updated: `2026-05-14`
 
@@ -9,6 +9,8 @@ Pack version: `v1.0.0` · Last updated: `2026-05-14`
 Languages: English | [中文](./README.zh-CN.md)
 
 Coding agents need executable specs, not vibes hidden in a chat thread.
+
+This is an independent AI context resource pack for Pimzino/spec-workflow-mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 ## The Problem
 
