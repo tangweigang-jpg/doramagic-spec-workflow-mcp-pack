@@ -10,7 +10,7 @@ Languages: English | [中文](./README.zh-CN.md)
 
 Coding agents need executable specs, not vibes hidden in a chat thread.
 
-This is an independent AI context resource pack for Pimzino/spec-workflow-mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
+This is an independent AI context resource pack for Pimzino/spec-workflow-mcp: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 ## The Problem
 
