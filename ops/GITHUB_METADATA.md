@@ -2,21 +2,22 @@
 
 ## About
 
-Description: Spec Workflow MCP Pack for AI coding agents — ready-to-use AGENTS.md and CLAUDE.md for loading a spec-driven workflow protocol with acceptance checks, step boundaries, and pitfall recovery into Claude Code, Cursor, or Codex.
+Description: Spec Workflow MCP AI context pack for Claude Code, Codex, Cursor, and Aider: AGENTS.md, CLAUDE.md, prompts, evals, pitfalls, and verification notes for Pimzino/spec-workflow-mcp.
 
-Homepage: https://doramagic.ai/projects/spec-workflow-mcp/
+Homepage: https://doramagic.ai/en/projects/spec-workflow-mcp/
 
 Topics:
 
-- mcp-tools
-- spec-driven-development
+- spec-workflow-mcp
+- ai-context-pack
+- ai-coding-agent
+- agents-md
 - claude-code
-- ai-agent
+- codex
+- cursor
+- mcp-tools
+- knowledge-base-q-and-a
 - workflow-automation
-- prompt-management
-- spec
-- workflow
-- mcp
 - node-based-workflow
 - local-first
 
@@ -35,7 +36,7 @@ Social preview: upload-ready asset available at `assets/social-preview.svg`; rec
 ## Metadata Rationale
 
 - Name keeps the `doramagic-{project-slug}-pack` pattern.
-- Description includes the upstream keyword, capability-pack type, concrete user outcome, and host/use artifact keywords.
-- Topics cover the upstream domain (`spec`, `workflow`, `mcp`, `mcp-tools`), the agent host (`claude-code`, `ai-agent`), and the use case (`spec-driven-development`, `prompt-management`, `workflow-automation`).
+- Description is unique per repository and frames the asset as a project-specific AI context pack, not a generic Doramagic backlink.
+- Topics combine upstream/project discovery terms with AI coding agent host terms.
+- Homepage points to the best currently available Doramagic project page for structured manual and SEO/GEO continuity.
 - Issue templates collect bug reports, usage questions, and pitfall reports as early traffic-quality signals.
-- Badges and low-pressure CTA improve first-impression trust and feedback conversion without turning the README into a landing page.
